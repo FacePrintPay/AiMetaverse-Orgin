@@ -1,0 +1,11 @@
+{
+  "node": "AiMetaverse-Orgin",
+  "repo": "FacePrintPay/AiMetaverse-Orgin",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/AiMetaverse-Orgin_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 23,
+  "ts": "2026-12-16T12:58:17Z"
+}
